@@ -14,25 +14,30 @@ I am a **Software Developer and Aspiring Cybersecurity Specialist**. My mission 
 ### 🛡️ Cybersecurity Training & Labs
 Here is my real-time progress on **TryHackMe** as I train in Linux fundamentals, network security, and defensive engineering:
 
-[![TryHackMe](https://shields.io)](https://tryhackme.com)
-
+<a href="https://tryhackme.com" target="_blank">
+  <img src="https://shields.io" alt="TryHackMe Profile" />
+</a>
 
 ---
 
-#### 🛠️ Technical Ecosystem
+### 🛠️ Technical Ecosystem
 
 #### 💻 Languages & Database
-![Python](https://shields.io) ![JavaScript](https://shields.io) ![SQL](https://shields.io) ![HTML5](https://shields.io) ![CSS3](https://shields.io)
+<img src="https://shields.io" alt="Python" /> <img src="https://shields.io" alt="JavaScript" /> <img src="https://shields.io" alt="SQL" /> <img src="https://shields.io" alt="HTML5" /> <img src="https://shields.io" alt="CSS3" />
 
 #### 🛡️ Tools & Developer Workflows
-![Git](https://shields.io) ![Linux](https://shields.io) ![Postman](https://shields.io)
+<img src="https://shields.io" alt="Git" /> <img src="https://shields.io" alt="Linux" /> <img src="https://shields.io" alt="Postman" />
 
 - **Specializations:** Secure Code Architecture, REST API Integrations, Data Parsing, Automation Scripting
-
 
 ---
 
 ### 🚀 Highlighted Repositories
 - 🐍 **[python-currency-automation](https://github.com):** An automated Python backend script that securely interfaces with live REST APIs to stream, parse, and generate structural JSON financial reports.
+
+---
+
+### 📬 Let's Connect!
+- **LinkedIn:** [Paste your full LinkedIn URL link here]
 
 ---
