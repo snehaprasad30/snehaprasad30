@@ -19,10 +19,16 @@ Here is my real-time progress on **TryHackMe** as I train in Linux fundamentals,
 
 ---
 
-### 🛠️ Technical Ecosystem
-- **Languages:** Python, JavaScript, HTML/CSS, SQL
+#### 🛠️ Technical Ecosystem
+
+#### 💻 Languages & Database
+![Python](https://shields.io) ![JavaScript](https://shields.io) ![SQL](https://shields.io) ![HTML5](https://shields.io) ![CSS3](https://shields.io)
+
+#### 🛡️ Tools & Developer Workflows
+![Git](https://shields.io) ![Linux](https://shields.io) ![Postman](https://shields.io)
+
 - **Specializations:** Secure Code Architecture, REST API Integrations, Data Parsing, Automation Scripting
-- **Developer Workflows:** Git, GitHub Desktop, Linux Environment, Postman
+
 
 ---
 
@@ -30,6 +36,3 @@ Here is my real-time progress on **TryHackMe** as I train in Linux fundamentals,
 - 🐍 **[python-currency-automation](https://github.com):** An automated Python backend script that securely interfaces with live REST APIs to stream, parse, and generate structural JSON financial reports.
 
 ---
-
-### 📬 Let's Connect!
-- **LinkedIn:** [Paste your full LinkedIn URL link here]
