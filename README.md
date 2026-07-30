@@ -11,19 +11,17 @@ I am a **Software Developer and Aspiring Cybersecurity Specialist**. My mission 
 
 ---
 
+### 🛡️ Cybersecurity Training & Labs
+Here is my real-time progress on **TryHackMe** as I train in Linux fundamentals, network security, and defensive engineering:
+
+[![TryHackMe](https://amazonaws.com)](https://tryhackme.com)
+
+---
+
 ### 🛠️ Technical Ecosystem
 - **Languages:** Python, JavaScript, HTML/CSS, SQL
 - **Specializations:** Secure Code Architecture, REST API Integrations, Data Parsing, Automation Scripting
 - **Developer Workflows:** Git, GitHub Desktop, Linux Environment, Postman
-
----
-
-### 🎯 Cybersecurity Labs & Training
-*Actively practicing hands-on defensive security, threat analysis, and network security:*
-
-[![TryHackMe](https://amazonaws.com)](https://tryhackme.com)
-
-*(Click the badge above to view my verified labs and completed security rooms!)*
 
 ---
 
@@ -33,4 +31,4 @@ I am a **Software Developer and Aspiring Cybersecurity Specialist**. My mission 
 ---
 
 ### 📬 Let's Connect!
-- **LinkedIn:** [YOUR_LINKEDIN_URL_HERE]
+- **LinkedIn:** [Paste your full LinkedIn URL link here]
