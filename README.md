@@ -14,7 +14,8 @@ I am a **Software Developer and Aspiring Cybersecurity Specialist**. My mission 
 ### 🛡️ Cybersecurity Training & Labs
 Here is my real-time progress on **TryHackMe** as I train in Linux fundamentals, network security, and defensive engineering:
 
-[![TryHackMe](https://amazonaws.com)](https://tryhackme.com)
+[![TryHackMe](https://shields.io)](https://tryhackme.com)
+
 
 ---
 
